@@ -1,8 +1,6 @@
 # CALCOUNTER
 
-Here's a well-structured **README.md** content for your **Calorie & Nutrition Calculator** project based on all its features:
-
----
+## LINK- https://calcounter0.netlify.app/
 
 ## 🧮 Calcount – Calorie & Nutrition Calculator
 
