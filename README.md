@@ -84,14 +84,9 @@ A modern, responsive web app to calculate your daily calorie needs and macronutr
    * Health tips
 5. Click **Reset** to start over.
 
----
 
-###  Future Improvements (Optional Ideas)
+###  Future Improvements 
 
 * Integration with **real food database API** for food logging.
 * Personalized meal suggestions based on results.
 * User authentication for saving progress and tracking.
-
----
-
-Let me know if you'd like this in a `.md` file format too.
